@@ -7,6 +7,9 @@ def months_to_goal(balance, goal, monthly):
     if balance >= goal:
         return 0
 
+    if monthly <= 0:
+        return None
+
     months = 0
     while balance < goal:
         balance += monthly
